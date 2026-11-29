@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 29 November 2026 — Original VW Beetle Frame artwork
+
+See the [artwork record](FRAME_ART_ORIGINAL_VOLKSWAGEN_BEETLE_2026-11-29.md) for source verification, generation prompts and both colour exports.
+
 ## 28 November 2026 — The Opportunity Rover Frame artwork
 
 See the [artwork record](FRAME_ART_OPPORTUNITY_ROVER_2026-11-28.md) for source verification, generation prompts and both colour exports.
