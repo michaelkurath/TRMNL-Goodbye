@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 30 November 2026 — The Xerces Blue Butterfly Frame artwork
+
+See the [artwork record](FRAME_ART_XERCES_BLUE_BUTTERFLY_2026-11-30.md) for source verification, generation prompts and both colour exports.
+
 ## 29 November 2026 — Original VW Beetle Frame artwork
 
 See the [artwork record](FRAME_ART_ORIGINAL_VOLKSWAGEN_BEETLE_2026-11-29.md) for source verification, generation prompts and both colour exports.

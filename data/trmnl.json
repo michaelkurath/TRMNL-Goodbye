@@ -1081,13 +1081,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/xerces-blue-butterfly-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/xerces-blue-butterfly-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/xerces-blue-butterfly-master-2x1.jpg",
-      "image_alt": "Monochrome natural-history engraving of a Xerces blue butterfly on deerweed",
+      "image_alt": "Artistic reconstruction of a historical male Xerces blue butterfly on a dune plant; not a present-day sighting.",
       "epitaph": "San Francisco's iridescent blue vanished as its coastal dunes became a city.",
       "why": "Urban development destroyed and fragmented the specialised dune habitat on which the butterfly depended.",
       "afterlife": "Museum specimens, genomic research, habitat restoration, and silvery blue stand-ins carry its warning forward.",
       "source_name": "California Academy of Sciences",
       "source_url": "https://www.calacademy.org/press/releases/california-academy-of-sciences-and-presidio-trust-repopulate-sand-dunes-with-relative",
-      "note": "The Academy describes the Xerces blue as extinct and records its disappearance from San Francisco in 1943."
+      "note": "The Academy describes the Xerces blue as extinct and records its disappearance from San Francisco in 1943.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/xerces-blue-butterfly-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/xerces-blue-butterfly-portrait.jpg"
     },
     {
       "id": "boeing-747-production",
