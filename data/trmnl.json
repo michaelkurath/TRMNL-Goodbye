@@ -841,13 +841,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/huia-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/huia-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/huia-master-2x1.jpg",
-      "image_alt": "Monochrome natural-history engraving of female and male Huia showing their different bills",
+      "image_alt": "Artistic reconstruction of historical female and male huia with contrasting bills and white-tipped tails; not a current sighting.",
       "epitaph": "Its white-tipped feathers outlasted the forest voice that wore them.",
       "why": "Introduced mammal predators and hunting likely drove this New Zealand forest bird to extinction.",
       "afterlife": "Museum specimens and cultural memory preserve this distinctive bird.",
       "source_name": "New Zealand Birds Online",
       "source_url": "https://www.nzbirdsonline.org.nz/species/huia",
-      "note": "1907 is the last accepted sighting. Some huia likely survived into the 1920s; the exact extinction date is unknown."
+      "note": "1907 is the last accepted sighting. Some huia likely survived into the 1920s; the exact extinction date is unknown.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/huia-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/huia-portrait.jpg"
     },
     {
       "id": "rms-queen-mary-service",

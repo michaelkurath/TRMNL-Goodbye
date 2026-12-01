@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 1 December 2026 — The Huia Frame artwork
+
+See the [artwork record](FRAME_ART_HUIA_2026-12-01.md) for source verification, generation prompts and both colour exports.
+
 ## 30 November 2026 — The Xerces Blue Butterfly Frame artwork
 
 See the [artwork record](FRAME_ART_XERCES_BLUE_BUTTERFLY_2026-11-30.md) for source verification, generation prompts and both colour exports.
