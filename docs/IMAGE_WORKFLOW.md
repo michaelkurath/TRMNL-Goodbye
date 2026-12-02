@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 2 December 2026 — Saturn V Frame artwork
+
+See the [artwork record](FRAME_ART_SATURN_V_2026-12-02.md) for source verification, generation prompts and both colour exports.
+
 ## 1 December 2026 — The Huia Frame artwork
 
 See the [artwork record](FRAME_ART_HUIA_2026-12-01.md) for source verification, generation prompts and both colour exports.
