@@ -925,13 +925,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/caribbean-monk-seal-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/caribbean-monk-seal-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/caribbean-monk-seal-master-2x1.jpg",
-      "image_alt": "Monochrome natural-history engraving of a Caribbean monk seal resting on a sandy cay",
+      "image_alt": "Artistic reconstruction of a Caribbean monk seal in imagined historical coastal habitat; the species is extinct.",
       "epitaph": "The Caribbean's only native seal vanished from waters that once held it by the thousands.",
       "why": "Centuries of intensive hunting for oil and food drove the species toward extinction.",
       "afterlife": "Museum specimens, historical accounts, and DNA studies preserve the lost seal's place among monk seals.",
       "source_name": "NOAA Fisheries",
       "source_url": "https://www.fisheries.noaa.gov/national/endangered-species-conservation/delisting-species-under-endangered-species-act",
-      "note": "1952 is the last confirmed sighting; NOAA declared the species extinct and removed it from the U.S. list in 2008."
+      "note": "1952 is the last confirmed sighting; NOAA declared the species extinct and removed it from the U.S. list in 2008.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/caribbean-monk-seal-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/caribbean-monk-seal-portrait.jpg"
     },
     {
       "id": "laserdisc-players",

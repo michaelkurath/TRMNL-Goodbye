@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 3 December 2026 — The Caribbean Monk Seal Frame artwork
+
+See the [artwork record](FRAME_ART_CARIBBEAN_MONK_SEAL_2026-12-03.md) for source verification, generation prompts and both colour exports.
+
 ## 2 December 2026 — Saturn V Frame artwork
 
 See the [artwork record](FRAME_ART_SATURN_V_2026-12-02.md) for source verification, generation prompts and both colour exports.
