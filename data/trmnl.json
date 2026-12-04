@@ -865,13 +865,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/rms-queen-mary-service-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/rms-queen-mary-service-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/rms-queen-mary-service-master-2x1.jpg",
-      "image_alt": "Monochrome museum engraving of RMS Queen Mary at sea during her passenger-service years",
+      "image_alt": "Artistic reconstruction of RMS Queen Mary during historical civilian passenger service, not the preserved ship sailing today.",
       "epitaph": "The Atlantic crossing became a destination only after the aeroplane made it unnecessary.",
       "why": "Cunard sold the ageing liner after 31 years on North Atlantic routes, ending her passenger voyages in 1967.",
       "afterlife": "Queen Mary remains permanently moored in Long Beach as a preserved ship, hotel, museum, and event venue.",
       "source_name": "The Queen Mary",
       "source_url": "https://www.queenmary.com/timeline-stats--fun-facts.htm",
-      "note": "The official timeline records the last eastbound transatlantic crossing as Voyage 513 in September 1967; the ship survives."
+      "note": "The official timeline records the last eastbound transatlantic crossing as Voyage 513 in September 1967; the ship survives.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/rms-queen-mary-service-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/rms-queen-mary-service-portrait.jpg"
     },
     {
       "id": "bramble-cay-melomys",

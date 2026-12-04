@@ -1,5 +1,9 @@
 # Exhibit image workflow
 
+## 4 December 2026 — RMS Queen Mary Passenger Service Frame artwork
+
+See the [artwork record](FRAME_ART_RMS_QUEEN_MARY_SERVICE_2026-12-04.md) for source verification, generation prompts and both colour exports.
+
 ## 3 December 2026 — The Caribbean Monk Seal Frame artwork
 
 See the [artwork record](FRAME_ART_CARIBBEAN_MONK_SEAL_2026-12-03.md) for source verification, generation prompts and both colour exports.
