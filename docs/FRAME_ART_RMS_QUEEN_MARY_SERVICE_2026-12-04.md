@@ -29,3 +29,14 @@ Use case: historical-scene. WIDE 16:9 landscape, export 2560 x 1440. Original co
 ### Portrait
 
 Use case: historical-scene. VERY TALL NARROW 9:16 portrait canvas (941 by 1672 or equivalent), export 1440 x 2560. Original colour artistic reconstruction for a 31.5-inch Spectra 6 e-paper Frame museum collection. Restrained gouache and period lithographic texture, strong readable forms, broad muted colour areas, quiet pale upper-right quarter reserved for an optional caption. No text, lettering, logos, signature, watermark, border or UI. An independently composed original illustration of RMS Queen Mary in historical 1950s civilian Atlantic passenger service. Entire ship seen from an elevated front three-quarter angle looking aft along the hull, bow low centre-left and stern receding toward middle-right. Long slender black hull with a thin red waterline, stepped white decks, exactly THREE red-orange black-capped funnels and two slim masts; understated small lifeboats. Avoid Queen Mary 2, modern cruise ship or present hotel fittings. Ship occupies at most 70 percent canvas width, with every bow, stern, mast and funnel fully inside and broad sea margins. Blue-grey sea fills lower half, subdued white wake behind, pale empty upper-right sky. Compact strong silhouette, muted blue, black, ivory, rust red. Not an exact voyage or a source-photo reproduction.
+
+## Software validation and approval status
+
+Catalogue and candidate validators, Saved State/filtering and compact payload tests, trmnlp lint, whitespace checks and applicable asset/catalogue/website checks passed. Twenty-four trmnlp/browser cases for this exhibit passed: both Frame orientations in Artwork only, optional title and Caption overlay modes; six compact Frame layouts; and all four layouts on OG landscape plus X landscape/portrait. Screenshots were visually reviewed. The review checked decoded image dimensions, orientation selection, caption bounds, reconstruction labels, credits and grayscale source containment. Catalogue IDs/order and all grayscale assets and URLs are preserved.
+
+Both immutable PR-commit image URLs below returned the exact reviewed RGB sRGB JPEG bytes at the required dimensions. No main artwork URL was checked or published before approval.
+
+- [landscape JPEG](https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/0efc9fb26c6d18e72c6a2a9fda4d6a327965be21/assets/exhibits/frame/rms-queen-mary-service-landscape.jpg)
+- [portrait JPEG](https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/0efc9fb26c6d18e72c6a2a9fda4d6a327965be21/assets/exhibits/frame/rms-queen-mary-service-portrait.jpg)
+
+Hosted CI has not yet reported a run or check suite for this PR. This does not constitute a passing CI result. The PR remains open for Michael’s explicit review and approval; physical Spectra 6 colour and wall-distance review remain pending.
