@@ -391,13 +391,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/pinta-island-tortoise-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/pinta-island-tortoise-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/pinta-island-tortoise-master-2x1.jpg",
-      "image_alt": "Monochrome illustration of a saddle-backed Pinta Island giant tortoise in volcanic habitat",
+      "image_alt": "Artistic reconstruction of a saddle-backed Pinta giant tortoise on volcanic ground.",
       "epitaph": "An entire lineage ended with one old tortoise called Lonesome George.",
       "why": "Centuries of hunting and introduced goats devastated the isolated Pinta population and its habitat.",
       "afterlife": "George remains a conservation symbol, while related hybrids may help restore parts of the lost lineage.",
       "source_name": "Galápagos Conservancy",
       "source_url": "https://www.galapagos.org/about_galapagos/lonesome-george/",
-      "note": "Lonesome George, the last known pure Pinta Island tortoise, died on 24 June 2012. Related hybrids retain some Pinta ancestry, so the subject remains the extinct pure lineage."
+      "note": "Lonesome George, the last known pure Pinta Island tortoise, died on 24 June 2012. Related hybrids retain some Pinta ancestry, so the subject remains the extinct pure lineage.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/pinta-island-tortoise-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/pinta-island-tortoise-portrait.jpg"
     },
     {
       "id": "swiss-telephone-book",
