@@ -15,7 +15,7 @@
 
   <div class="outline rounded h--[66cqh] lg:h--[64cqh] lg:portrait:h--[52cqh] w--full shrink-0">
     <picture class="w--full h--full">
-      <img class="goodbye-panel-classic image {% if selected.id == "huia" or selected.id == "saturn-v" or selected.id == "rms-queen-mary-service" %}image--contain{% else %}image--cover{% endif %} image-dither rounded w--full h--full" src="{{ selected.image_url_wide | default: selected.image_url }}" alt="{{ selected.image_alt }}">
+      <img class="goodbye-panel-classic image {% if selected.id == "huia" or selected.id == "saturn-v" or selected.id == "rms-queen-mary-service" or selected.id == "pinta-island-tortoise" %}image--contain{% else %}image--cover{% endif %} image-dither rounded w--full h--full" src="{{ selected.image_url_wide | default: selected.image_url }}" alt="{{ selected.image_alt }}">
       {{ frame_panel_art }}
     </picture>
   </div>
