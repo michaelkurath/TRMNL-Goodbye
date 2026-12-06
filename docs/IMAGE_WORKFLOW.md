@@ -1074,3 +1074,5 @@ Full prompt, crop-safety correction and export details: [image update](IMAGE_UPD
 Original built-in monochrome artwork. Full prompt and exports: [image record](IMAGE_UPDATE_2026-10-30.md). Inspect all 12 device layouts before merge.
 
 - 2026-12-05 · [pinta-island-tortoise Frame artwork and prompts](FRAME_ART_PINTA_ISLAND_TORTOISE_2026-12-05.md)
+
+- 2026-12-06 · [airbus-a380-production Frame artwork and prompts](FRAME_ART_AIRBUS_A380_PRODUCTION_2026-12-06.md)
