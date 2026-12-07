@@ -1076,3 +1076,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-05 · [pinta-island-tortoise Frame artwork and prompts](FRAME_ART_PINTA_ISLAND_TORTOISE_2026-12-05.md)
 
 - 2026-12-06 · [airbus-a380-production Frame artwork and prompts](FRAME_ART_AIRBUS_A380_PRODUCTION_2026-12-06.md)
+
+- 2026-12-07 · [kepler-space-telescope Frame artwork and prompts](FRAME_ART_KEPLER_SPACE_TELESCOPE_2026-12-07.md)
