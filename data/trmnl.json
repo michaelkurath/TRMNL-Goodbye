@@ -909,13 +909,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/srn4-hovercraft-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/srn4-hovercraft-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/srn4-hovercraft-master-2x1.jpg",
-      "image_alt": "Monochrome museum engraving of an SR.N4 Mk III cross-Channel hovercraft at speed",
+      "image_alt": "Artistic reconstruction of An SR.N4 cross-Channel hovercraft on a crossing.",
       "epitaph": "The ferry that flew above the Channel lost its race to tunnels and faster ships.",
       "why": "Ageing craft and high maintenance costs ended regular cross-Channel car-hovercraft service.",
       "afterlife": "Princess Anne survives at the Hovercraft Museum as the sole surviving Dover–Calais SR.N4.",
       "source_name": "James Hovercraft",
       "source_url": "https://www.jameshovercraft.co.uk/srn4-last-days",
-      "note": "The final Hoverspeed services ran over the weekend of 1 October 2000; the Hovercraft Museum preserves Princess Anne."
+      "note": "The final Hoverspeed services ran over the weekend of 1 October 2000; the Hovercraft Museum preserves Princess Anne.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/srn4-hovercraft-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/srn4-hovercraft-portrait.jpg"
     },
     {
       "id": "caribbean-monk-seal",
