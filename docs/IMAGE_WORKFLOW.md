@@ -1080,3 +1080,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-07 · [kepler-space-telescope Frame artwork and prompts](FRAME_ART_KEPLER_SPACE_TELESCOPE_2026-12-07.md)
 
 - 2026-12-08 · [srn4-hovercraft Frame artwork and prompts](FRAME_ART_SRN4_HOVERCRAFT_2026-12-08.md)
+
+- 2026-12-09 · [mir-space-station Frame artwork and prompts](FRAME_ART_MIR_SPACE_STATION_2026-12-09.md)
