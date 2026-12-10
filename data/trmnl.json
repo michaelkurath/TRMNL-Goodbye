@@ -579,13 +579,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/tu-144-passenger-service-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/tu-144-passenger-service-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/tu-144-passenger-service-master-2x1.jpg",
-      "image_alt": "Monochrome technical engraving of a Tu-144S airliner on final approach",
+      "image_alt": "Artistic reconstruction of A Tu-144 passenger jet with its droop nose and canards deployed.",
       "epitaph": "It promised a second supersonic future—and carried passengers for only seven months.",
       "why": "Operational difficulties and high costs ended passenger service after a fatal test-flight crash.",
       "afterlife": "Preserved aircraft and NASA’s later flying laboratory kept its remarkable engineering story airborne.",
       "source_name": "Technik Museum Sinsheim",
       "source_url": "https://www.technik-museum.de/en/community/museum-stories/25-years-on-the-museum-roof-the-tupolev-tu-144/",
-      "note": "Passenger flights began in November 1977 and ended in 1978; cargo, test, and research flights continued later."
+      "note": "Passenger flights began in November 1977 and ended in 1978; cargo, test, and research flights continued later.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/tu-144-passenger-service-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/tu-144-passenger-service-portrait.jpg"
     },
     {
       "id": "bbc-ceefax",
