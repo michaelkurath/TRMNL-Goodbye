@@ -1241,13 +1241,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/swissair-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/swissair-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/swissair-master-2x1.jpg",
-      "image_alt": "Monochrome museum portrait of a grounded four-engine Swiss passenger jet before an Alpine horizon",
+      "image_alt": "Artistic reconstruction of A Swissair Coronado with a red tail and Swiss cross.",
       "epitaph": "The flying bank became the airline whose grounded fleet shocked a nation.",
       "why": "An expensive acquisition strategy, heavy losses, and a liquidity crisis brought the airline down.",
       "afterlife": "Aircraft, uniforms, posters, archives, and successor Swiss preserve the identity of the national carrier.",
       "source_name": "Swiss National Museum and Swiss Federal Archives",
       "source_url": "https://blog.nationalmuseum.ch/2020/06/swissair-grounding/",
-      "note": "Swissair was founded in 1931 and grounded in October 2001; limited flights and the legal transition continued, so the endpoint is marked uncertain."
+      "note": "Swissair was founded in 1931 and grounded in October 2001; limited flights and the legal transition continued, so the endpoint is marked uncertain.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/swissair-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/swissair-portrait.jpg"
     },
     {
       "id": "windows-phone",
