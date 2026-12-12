@@ -1088,3 +1088,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-11 · [swissair Frame artwork and prompts](FRAME_ART_SWISSAIR_2026-12-11.md)
 
 - 2026-12-11 · [swissair Frame artwork and prompts](FRAME_ART_SWISSAIR_2026-12-11.md)
+
+- 2026-12-12 · [new-york-subway-token Frame artwork and prompts](FRAME_ART_NEW_YORK_SUBWAY_TOKEN_2026-12-12.md)
