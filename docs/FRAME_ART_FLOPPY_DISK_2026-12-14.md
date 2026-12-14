@@ -1,0 +1,13 @@
+# THE FLOPPY DISK · 14 December 2026
+
+[IBM History](https://www.ibm.com/history/floppy-disk) documents the format’s transition from standard storage to obsolescence. [Computerworld](https://www.computerworld.com/article/1549660/sony-to-halt-floppy-disk-sales-in-2011.html) records Sony’s decision to stop Japanese sales of 3.5-inch disks by March 2011. The medium survives in legacy equipment and through recycled stock, as documented by the [South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3196714/floppy-disk-business-still-booming-one-company-serving-embroidery-airline-industries-relying-90s-era). The disk and drive in the artwork are unbranded interpretations.
+
+Original artistic reconstructions generated with OpenAI ImageGen. Separate landscape and portrait compositions. RGB JPEG, Lanczos fit, embedded sRGB, quality 83, and 4:4:4 chroma. Physical Spectra 6 review remains pending.
+
+## [Landscape](../assets/exhibits/frame/floppy-disk-landscape.jpg) · 2560 × 1440
+
+Original museum still life, ink engraving texture under opaque colour gouache. One cobalt 3.5-inch floppy disk with square hard-shell plastic and single clipped upper corner, broad silver metal shutter flush at top edge and a warm cream blank paper label, a tiny write-protect notch. The floppy is the clearly recognisable subject, bold shape and carefully drawn plastic and metal. Period beige desktop drive subtly in the distance. Restrained blue, cream, brass and ink-black, no type or logo. Wide 16:9 composition, disk propped upright on the lower-left half of walnut desk in three-quarter view, broad uninterrupted dark petrol-blue wall over the upper-right. Full-bleed TRMNL Frame artwork, quiet upper-right area reserved for the optional caption, no caption or watermark.
+
+## [Portrait](../assets/exhibits/frame/floppy-disk-portrait.jpg) · 1440 × 2560
+
+Original museum still life, ink engraving texture under opaque colour gouache. One cobalt 3.5-inch floppy disk with square hard-shell plastic and single clipped upper corner, broad silver metal shutter flush at top edge and a warm cream blank paper label, a tiny write-protect notch. The floppy is the clearly recognisable subject, bold shape and carefully drawn plastic and metal. Period beige desktop drive subtly in the distance. Restrained blue, cream, brass and ink-black, no type or logo. Tall 9:16 separately composed close museum view: looking slightly down on the disk resting diagonally on a small stack of two diskettes on walnut, large in lower two thirds with metal shutter entirely visible, subdued navy background left quiet in the upper right. Full-bleed TRMNL Frame artwork, quiet upper-right area reserved for the optional caption, no caption or watermark.

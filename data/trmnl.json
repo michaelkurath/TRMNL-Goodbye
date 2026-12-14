@@ -13,13 +13,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/floppy-disk.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/floppy-disk-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/floppy-disk-master-2x1.jpg",
-      "image_alt": "Monochrome illustration of a 3.5-inch floppy disk",
+      "image_alt": "Artistic reconstruction of a 3.5-inch floppy disk on a wooden desktop.",
       "epitaph": "Once found on every desk; now preserved inside the Save icon.",
       "why": "Smaller, faster, and vastly larger storage made its tiny capacity and fragile magnetic media impractical.",
       "afterlife": "Specialist manufacturers, old machinery, collectors, and one remarkably durable icon keep it alive.",
       "source_name": "IBM History",
       "source_url": "https://www.ibm.com/history/floppy-disk",
-      "note": "2011 marks the end of Sony's 3.5-inch floppy production, not the disappearance of every floppy disk."
+      "note": "2011 marks the end of Sony's 3.5-inch floppy production, not the disappearance of every floppy disk.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/floppy-disk-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/floppy-disk-portrait.jpg"
     },
     {
       "id": "concorde",

@@ -1092,3 +1092,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-12 · [new-york-subway-token Frame artwork and prompts](FRAME_ART_NEW_YORK_SUBWAY_TOKEN_2026-12-12.md)
 
 - 2026-12-13 · [bbc-ceefax Frame artwork and prompts](FRAME_ART_BBC_CEEFAX_2026-12-13.md)
+
+- 2026-12-14 · [floppy-disk Frame artwork and prompts](FRAME_ART_FLOPPY_DISK_2026-12-14.md)
