@@ -139,13 +139,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/pan-am.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/pan-am-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/pan-am-master-2x1.jpg",
-      "image_alt": "Monochrome illustration of a 1970s jumbo jet at an airport",
+      "image_alt": "Artistic reconstruction of a Pan Am Boeing 747 at a jet-age airport gate.",
       "epitaph": "Its blue globe once meant that the wider world was finally within reach.",
       "why": "Deregulation, rising costs, debt, and the loss of key assets left the pioneering airline unable to continue.",
       "afterlife": "Its routes, terminals, branding, and jet-age mythology remain embedded in commercial aviation history.",
       "source_name": "Smithsonian Air and Space Museum",
       "source_url": "https://airandspace.si.edu/explore/stories/pan-american-airways-international-commercial-aviation",
-      "note": "Pan American World Airways ceased operations in December 1991."
+      "note": "Pan American World Airways ceased operations in December 1991.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/pan-am-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/pan-am-portrait.jpg"
     },
     {
       "id": "passenger-pigeon",
