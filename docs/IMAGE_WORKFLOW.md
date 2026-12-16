@@ -1096,3 +1096,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-14 · [floppy-disk Frame artwork and prompts](FRAME_ART_FLOPPY_DISK_2026-12-14.md)
 
 - 2026-12-15 · [pan-am Frame artwork and prompts](FRAME_ART_PAN_AM_2026-12-15.md)
+
+- 2026-12-16 · [ipod Frame artwork and prompts](FRAME_ART_IPOD_2026-12-16.md)
