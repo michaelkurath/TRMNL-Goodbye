@@ -77,13 +77,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/ipod.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/ipod-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/ipod-master-2x1.jpg",
-      "image_alt": "Monochrome illustration of a click-wheel music player",
+      "image_alt": "Artistic reconstruction of a white wheel-controlled iPod with wired earbuds.",
       "epitaph": "A thousand songs left the pocket when the pocket became a phone.",
       "why": "Music playback became one function of the iPhone and other connected devices instead of a separate product.",
       "afterlife": "Used iPods, repair communities, and the click wheel preserve a distraction-free way to listen.",
       "source_name": "Apple Newsroom",
       "source_url": "https://www.apple.com/newsroom/2022/05/the-music-lives-on/",
-      "note": "Apple ended the product line after selling remaining iPod touch stock."
+      "note": "Apple ended the product line after selling remaining iPod touch stock.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/ipod-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/ipod-portrait.jpg"
     },
     {
       "id": "flash-player",
