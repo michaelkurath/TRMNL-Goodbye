@@ -967,13 +967,15 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/laserdisc-players-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/laserdisc-players-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/laserdisc-players-master-2x1.jpg",
-      "image_alt": "Monochrome museum engraving of a LaserDisc player, two large optical discs, and a CRT television",
+      "image_alt": "Artistic reconstruction of a reflective LaserDisc beside a home video player.",
       "epitaph": "The future once arrived on a silver platter the size of a record.",
       "why": "DVD and Blu-ray dominated home video while scarce parts made the last players difficult to manufacture.",
       "afterlife": "Collectors, film archives, arcade hardware, and preserved discs keep the analogue optical format spinning.",
       "source_name": "Pioneer",
       "source_url": "https://global.pioneer/en/corp/news/press/index/1380/",
-      "note": "Pioneer announced on 14 January 2009 that it would end LaserDisc-player production after about 3,000 final units."
+      "note": "Pioneer announced on 14 January 2009 that it would end LaserDisc-player production after about 3,000 final units.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/laserdisc-players-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/laserdisc-players-portrait.jpg"
     },
     {
       "id": "google-hangouts",
