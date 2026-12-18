@@ -549,7 +549,9 @@
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/ikea-catalogue-standard-4x3.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/ikea-catalogue-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/responsive-v2/ikea-catalogue-master-2x1.jpg",
-      "image_alt": "Interpretive monochrome illustration of an open furniture catalogue"
+      "image_alt": "Artistic reconstruction of an open Scandinavian furniture catalogue on an oak table.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/ikea-catalogue-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/ikea-catalogue-portrait.jpg"
     },
     {
       "id": "golden-toad",
