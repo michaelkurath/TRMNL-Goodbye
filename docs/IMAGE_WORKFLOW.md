@@ -1102,3 +1102,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-17 · [laserdisc-players Frame artwork and prompts](FRAME_ART_LASERDISC_PLAYERS_2026-12-17.md)
 
 - 2026-12-18 · [ikea-catalogue Frame artwork and prompts](FRAME_ART_IKEA_CATALOGUE_2026-12-18.md)
+
+- 2026-12-19 · [domestic-icebox Frame artwork and prompts](FRAME_ART_DOMESTIC_ICEBOX_2026-12-19.md)
