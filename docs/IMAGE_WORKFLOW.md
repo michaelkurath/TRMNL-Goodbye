@@ -1104,3 +1104,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-18 · [ikea-catalogue Frame artwork and prompts](FRAME_ART_IKEA_CATALOGUE_2026-12-18.md)
 
 - 2026-12-19 · [domestic-icebox Frame artwork and prompts](FRAME_ART_DOMESTIC_ICEBOX_2026-12-19.md)
+
+- 2026-12-20 · [betamax-videocassettes Frame artwork and prompts](FRAME_ART_BETAMAX_VIDEOCASSETTES_2026-12-20.md)
