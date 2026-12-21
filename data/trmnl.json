@@ -425,7 +425,9 @@
       "afterlife": "Libraries, archives, and digitised directories preserve a detailed map of Swiss households and businesses.",
       "source_name": "Swiss National Museum",
       "source_url": "https://blog.nationalmuseum.ch/en/2022/11/the-last-phone-book/",
-      "note": "The first Swiss directory appeared in Zurich in 1880; the final printed regional editions were issued in 2022."
+      "note": "The first Swiss directory appeared in Zurich in 1880; the final printed regional editions were issued in 2022.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/swiss-telephone-book-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/swiss-telephone-book-portrait.jpg"
     },
     {
       "id": "netflix-dvd-by-mail",
