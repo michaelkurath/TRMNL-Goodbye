@@ -1247,7 +1247,9 @@
       "afterlife": "Surviving Cougars, Comets, Marauders, Grand Marquis cars, clubs, and archives preserve the marque.",
       "source_name": "Ford Motor Company",
       "source_url": "https://corporate.ford.com/articles/history/history-of-the-mercury-brand.html",
-      "note": "Production ceased in late 2010 and the final Mercury, a Grand Marquis, left the line on 4 January 2011; the asterisk preserves the boundary."
+      "note": "Production ceased in late 2010 and the final Mercury, a Grand Marquis, left the line on 4 January 2011; the asterisk preserves the boundary.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/mercury-automobiles-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/mercury-automobiles-portrait.jpg"
     },
     {
       "id": "swissair",

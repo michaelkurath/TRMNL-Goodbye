@@ -1108,3 +1108,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-20 · [betamax-videocassettes Frame artwork and prompts](FRAME_ART_BETAMAX_VIDEOCASSETTES_2026-12-20.md)
 
 - 2026-12-21 · [swiss-telephone-book Frame artwork and prompts](FRAME_ART_SWISS_TELEPHONE_BOOK_2026-12-21.md)
+
+- 2026-12-22 · [mercury-automobiles Frame artwork and prompts](FRAME_ART_MERCURY_AUTOMOBILES_2026-12-22.md)
