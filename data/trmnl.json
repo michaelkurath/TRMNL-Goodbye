@@ -1185,7 +1185,9 @@
       "afterlife": "Used decks, blank discs, live recordings, and a devoted collector scene keep the format spinning.",
       "source_name": "ITV News",
       "source_url": "https://www.itv.com/news/update/2013-02-01/sony-ends-minidisc-production/",
-      "note": "Sony announced that its final batch of MiniDisc players would ship in March 2013 before manufacturing stopped."
+      "note": "Sony announced that its final batch of MiniDisc players would ship in March 2013 before manufacturing stopped.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/minidisc-players-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/minidisc-players-portrait.jpg"
     },
     {
       "id": "falkland-islands-wolf",
