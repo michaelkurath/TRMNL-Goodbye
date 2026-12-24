@@ -1112,3 +1112,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-22 · [mercury-automobiles Frame artwork and prompts](FRAME_ART_MERCURY_AUTOMOBILES_2026-12-22.md)
 
 - 2026-12-23 · [minidisc-players Frame artwork and prompts](FRAME_ART_MINIDISC_PLAYERS_2026-12-23.md)
+
+- 2026-12-24 · [cern-lep-collider Frame artwork and prompts](FRAME_ART_CERN_LEP_COLLIDER_2026-12-24.md)
