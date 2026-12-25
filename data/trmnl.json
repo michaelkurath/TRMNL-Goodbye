@@ -1207,7 +1207,9 @@
       "afterlife": "Museum skins, bones, Darwin's warning, and the Warrah's island names preserve its memory.",
       "source_name": "Falkland Islands Museum and National Trust",
       "source_url": "https://falklands-museum.com/the-warrah",
-      "note": "The museum says the last Warrah was said to have been killed at Shallow Bay in 1876; the asterisk preserves that historical uncertainty."
+      "note": "The museum says the last Warrah was said to have been killed at Shallow Bay in 1876; the asterisk preserves that historical uncertainty.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/falkland-islands-wolf-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/falkland-islands-wolf-portrait.jpg"
     },
     {
       "id": "betamax-videocassettes",
