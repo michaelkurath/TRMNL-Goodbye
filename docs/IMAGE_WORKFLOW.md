@@ -1116,3 +1116,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-24 · [cern-lep-collider Frame artwork and prompts](FRAME_ART_CERN_LEP_COLLIDER_2026-12-24.md)
 
 - 2026-12-25 · [falkland-islands-wolf Frame artwork and prompts](FRAME_ART_FALKLAND_ISLANDS_WOLF_2026-12-25.md)
+
+- 2026-12-26 · [bramble-cay-melomys Frame artwork and prompts](FRAME_ART_BRAMBLE_CAY_MELOMYS_2026-12-26.md)
