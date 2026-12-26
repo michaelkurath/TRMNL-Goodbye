@@ -915,7 +915,9 @@
       "afterlife": "Museum specimens and field records preserve a warning from a species lost within living memory.",
       "source_name": "Australian Museum",
       "source_url": "https://australian.museum/learn/australia-over-time/extinct-animals/melomys-rubicola/",
-      "note": "Last seen in 2009 and declared extinct by Australia in 2019; possible occurrence in Papua New Guinea remains unproven."
+      "note": "Last seen in 2009 and declared extinct by Australia in 2019; possible occurrence in Papua New Guinea remains unproven.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/bramble-cay-melomys-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/bramble-cay-melomys-portrait.jpg"
     },
     {
       "id": "srn4-hovercraft",
