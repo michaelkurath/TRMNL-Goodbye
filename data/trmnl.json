@@ -277,7 +277,9 @@
       "afterlife": "Digitised editions, surviving catalogues, mail-order houses, and museums preserve its inventory of American life.",
       "source_name": "Smithsonian Magazine",
       "source_url": "https://www.smithsonianmag.com/innovation/before-folding-30-years-ago-the-sears-catalog-sold-some-surprising-products-180981504/",
-      "note": "Sears issued its first catalogue in 1888 and ceased production of the Big Book on 25 January 1993; specialised catalogues had different timelines."
+      "note": "Sears issued its first catalogue in 1888 and ceased production of the Big Book on 25 January 1993; specialised catalogues had different timelines.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/sears-big-book-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/sears-big-book-portrait.jpg"
     },
     {
       "id": "vine",
