@@ -1120,3 +1120,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-26 · [bramble-cay-melomys Frame artwork and prompts](FRAME_ART_BRAMBLE_CAY_MELOMYS_2026-12-26.md)
 
 - 2026-12-27 · [sears-big-book Frame artwork and prompts](FRAME_ART_SEARS_BIG_BOOK_2026-12-27.md)
+
+- 2026-12-28 · [christmas-island-pipistrelle Frame artwork and prompts](FRAME_ART_CHRISTMAS_ISLAND_PIPISTRELLE_2026-12-28.md)
