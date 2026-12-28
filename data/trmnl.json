@@ -1045,7 +1045,9 @@
       "afterlife": "Museum specimens, acoustic records, and the failed rescue effort preserve an urgent conservation lesson.",
       "source_name": "Australia State of the Environment",
       "source_url": "https://soe.dcceew.gov.au/biodiversity/environment/flora-and-fauna",
-      "note": "Its last echolocation call was detected in August 2009; Australia formally listed the species as extinct in 2021."
+      "note": "Its last echolocation call was detected in August 2009; Australia formally listed the species as extinct in 2021.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/christmas-island-pipistrelle-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/christmas-island-pipistrelle-portrait.jpg"
     },
     {
       "id": "printed-uk-yellow-pages",
