@@ -449,7 +449,9 @@
       "afterlife": "Discs, envelopes, queues, and memories remain after the streaming service outlived its postal ancestor.",
       "source_name": "Associated Press",
       "source_url": "https://apnews.com/article/b60e8b312ec395cd69b3522ac842a9c7",
-      "note": "The DVD-by-mail service began in 1998 and mailed its final discs on 29 September 2023. Netflix streaming continued."
+      "note": "The DVD-by-mail service began in 1998 and mailed its final discs on 29 September 2023. Netflix streaming continued.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/netflix-dvd-by-mail-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/netflix-dvd-by-mail-portrait.jpg"
     },
     {
       "id": "google-stadia",
