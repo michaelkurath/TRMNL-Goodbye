@@ -1124,3 +1124,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-28 · [christmas-island-pipistrelle Frame artwork and prompts](FRAME_ART_CHRISTMAS_ISLAND_PIPISTRELLE_2026-12-28.md)
 
 - 2026-12-29 · [netflix-dvd-by-mail Frame artwork and prompts](FRAME_ART_NETFLIX_DVD_BY_MAIL_2026-12-29.md)
+
+- 2026-12-30 · [western-union-telegram Frame artwork and prompts](FRAME_ART_WESTERN_UNION_TELEGRAM_2026-12-30.md)

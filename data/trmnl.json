@@ -341,7 +341,9 @@
       "afterlife": "Forms, terse writing conventions, archives, and other providers preserve the medium and its ceremonial uses.",
       "source_name": "Massachusetts Historical Society",
       "source_url": "https://www.masshist.org/object-of-the-month/objects/the-last-days-of-the-telegram-2006-03-01",
-      "note": "Western Union discontinued its telegram service on 27 January 2006. Other companies continued sending telegrams, so the subject remains company-specific."
+      "note": "Western Union discontinued its telegram service on 27 January 2006. Other companies continued sending telegrams, so the subject remains company-specific.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/western-union-telegram-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/western-union-telegram-portrait.jpg"
     },
     {
       "id": "arecibo-telescope",
