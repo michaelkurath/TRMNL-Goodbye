@@ -18,8 +18,12 @@ custom_fields:
   field_type: author_bio
   name: About GOODBYE
   category: custom,education
-  description: A museum label for one randomly selected discontinued, retired, replaced, extinct, or nearly vanished thing.
+  description: >-
+    A quiet museum of discontinued, retired, replaced, extinct, and nearly vanished things. From obsolete technology to transport and everyday objects, each refresh reveals one forgotten part of our shared history, with a concise explanation of why it disappeared and what remains today. Original interpretive illustrations accompany each sourced exhibit. Choose a category, enjoy the full collection, or select particular exhibits through the catalogue picker. A saved rotation avoids repeating exhibits until the selected pool has cycled. The classic layouts work on TRMNL OG and X; the growing Frame collection adds separately composed landscape and portrait colour artwork, with optional captions.
+    <br><br>Explore the related museums by Michael Kurath:
+    <a href="https://trmnl.com/recipes/still-here-498915">STILL HERE</a> (unexpected survivors); <a href="https://trmnl.com/recipes/never-built-498879">NEVER BUILT</a> (futures that never happened); <a href="https://trmnl.com/recipes/built-543792">BUILT</a> (how engineering made landmarks real).
   github_url: https://github.com/michaelkurath/TRMNL-Goodbye
+  learn_more_url: https://michaelkurath.github.io/TRMNL-Goodbye/
 - keyname: category
   name: Category
   field_type: select
