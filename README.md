@@ -8,6 +8,16 @@ farewell, rendered as a monochrome museum placard. Saved State remembers the
 current rotation for each plugin installation, so an exhibit is not repeated
 until every entry in the selected category has appeared.
 
+## The museum collection
+
+[Install GOODBYE on TRMNL](https://trmnl.com/recipes/goodbye-467205) · [Explore the companion website](https://michaelkurath.github.io/TRMNL-Goodbye/)
+
+Discover the other independently installable recipes in the same illustrated museum collection:
+
+- [STILL HERE](https://trmnl.com/recipes/still-here-498915) — Unexpected survivors.
+- [NEVER BUILT](https://trmnl.com/recipes/never-built-498879) — Futures that never happened.
+- [BUILT](https://trmnl.com/recipes/built-543792) — How engineering made landmarks real.
+
 ## Choose exhibits
 
 Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy your selection from the catalogue picker and paste it into **My exhibits**. A single title stays on screen. Several titles use the normal refresh and rotation rules. Your selection can span categories. **Full Collection** is the default, and it also applies when no selected titles are available. Choose **Frame** under **Display edition** to use **My Frame exhibits**, which lists exhibits with both colour orientations. The companion website marks those titles as Frame-ready.
