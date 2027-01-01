@@ -1113,7 +1113,9 @@
       "afterlife": "Memories, shop signs, pick-and-mix counters, archives, and an unrelated online brand preserve its name.",
       "source_name": "RTÉ News",
       "source_url": "https://www.rte.ie/news/2009/0103/112254-woolworths/",
-      "note": "The remaining 200 of Woolworths' 807 UK stores were scheduled to close on 6 January 2009."
+      "note": "The remaining 200 of Woolworths' 807 UK stores were scheduled to close on 6 January 2009.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/woolworths-uk-stores-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/woolworths-uk-stores-portrait.jpg"
     },
     {
       "id": "xerces-blue-butterfly",
