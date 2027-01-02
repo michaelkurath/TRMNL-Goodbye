@@ -1031,7 +1031,9 @@
       "afterlife": "Surviving machines, city tours, collectors, and later Segway-branded scooters preserve its unlikely silhouette.",
       "source_name": "Associated Press",
       "source_url": "https://abcnews.com/Business/segway-ending-production-iconic-personal-vehicle/story?id=71425788",
-      "note": "Segway ended production of the original Personal Transporter on 15 July 2020; the wider Segway brand continued."
+      "note": "Segway ended production of the original Personal Transporter on 15 July 2020; the wider Segway brand continued.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/segway-pt-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Goodbye/main/assets/exhibits/frame/segway-pt-portrait.jpg"
     },
     {
       "id": "christmas-island-pipistrelle",

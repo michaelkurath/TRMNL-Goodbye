@@ -1130,3 +1130,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-31 · [Paper airline ticket Frame artwork and prompts](FRAME_ART_IATA_PAPER_AIRLINE_TICKET_2026-12-31.md)
 
 - 2027-01-01 · [Woolworths UK Frame artwork and prompts](FRAME_ART_WOOLWORTHS_UK_STORES_2027-01-01.md)
+
+- 2027-01-02 · [Segway PT Frame artwork and prompts](FRAME_ART_SEGWAY_PT_2027-01-02.md)
